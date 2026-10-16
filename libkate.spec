@@ -9,7 +9,7 @@
 Summary:	Karaoke and text codec for embedding in ogg
 Name:		libkate
 Version:	0.4.3
-Release:	1
+Release:	2
 License:	BSD
 Group:		System/Libraries
 URL:            https://gitlab.xiph.org/xiph/kate
