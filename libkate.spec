@@ -9,7 +9,7 @@
 Summary:	Karaoke and text codec for embedding in ogg
 Name:		libkate
 Version:	0.4.3
-Release:	2
+Release:	3
 License:	BSD
 Group:		System/Libraries
 URL:            https://gitlab.xiph.org/xiph/kate
@@ -69,7 +69,7 @@ Group:		Development/Python
 Summary:	Karaoke and text codec for embedding in ogg
 Requires:	liboggz-tools
 Requires:	%{name}-tools = %{version}-%{release}
-Requires:	wxPythonGTK
+Requires:	python-wxpython
 
 %description -n python-kdj
 This package includes the python binding for %{name}.
